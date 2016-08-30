@@ -1,0 +1,11 @@
+    /lib/
+      /win/
+        /images/
+            FileDialog_Active.png
+            FileDialog_Background.png
+            FileDialog_Inactive.png
+            FileDialog_Scroll.png
+            FileDialog_ScrollSmall.png
+      /resources/
+        /sounds/
+          horrordrone.mp3
