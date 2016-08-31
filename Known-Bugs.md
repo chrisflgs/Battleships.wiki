@@ -10,6 +10,5 @@
 * Tiles that have already been selected are still selectable
 * If you hit the same tile, it increases shot count
 * AI Difficulty
-* Grid starts at (0,0) - top left.
 
 ***
